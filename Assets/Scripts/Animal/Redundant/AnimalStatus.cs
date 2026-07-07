@@ -1,10 +1,5 @@
 using System.Collections;
-using System.Collections.Generic;
-using System.Xml;
-using Unity.VisualScripting;
-using Unity.VisualScripting.Antlr3.Runtime.Misc;
 using UnityEngine;
-using UnityEngine.AI;
 
 public class AnimalStatus : BaseBehaviour
 {
