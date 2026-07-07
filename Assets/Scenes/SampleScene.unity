@@ -98,7 +98,7 @@ LightmapSettings:
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
   m_LightingDataAsset: {fileID: 0}
-  m_LightingSettings: {fileID: 961650873}
+  m_LightingSettings: {fileID: 0}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -123,519 +123,129 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1001 &86462194
-PrefabInstance:
+--- !u!1 &353960802
+GameObject:
   m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (4)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -4.0570216
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 8.222792
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &134574771
-PrefabInstance:
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 353960804}
+  - component: {fileID: 353960803}
+  m_Layer: 0
+  m_Name: Animals
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &353960803
+MonoBehaviour:
   m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (5)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 1.3106065
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -18.631767
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &203356078
-PrefabInstance:
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 353960802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca180669c12b26746b5a4fa7bcdbf7b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spawn: {fileID: 44723060264379778, guid: a2101500accac624392850faaf8a49ba, type: 3}
+--- !u!4 &353960804
+Transform:
   m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 353960802}
   serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (3)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -8.619633
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 1.2312431
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &229413153
-PrefabInstance:
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &374006304 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 44723060264379778, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
+  m_PrefabInstance: {fileID: 928894889}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &374006305
+MonoBehaviour:
   m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (6)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -10.801655
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.0000019073486
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 1.8118877
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &252484909
-PrefabInstance:
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 374006304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fec61f952e337c24ba1ea6d520026979, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &374006308
+MonoBehaviour:
   m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (17)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.72250366
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 7.710353
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &274854202
-PrefabInstance:
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 374006304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20aee0c7c628b994393f9d1bbfd91a6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  stats: {fileID: 11400000, guid: 5fefab8a533961846b6a0e930c28c13f, type: 2}
+--- !u!114 &374006311
+MonoBehaviour:
   m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (13)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -9.867535
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 3.2263937
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &392035953
-PrefabInstance:
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 374006304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c23b752f2a4218d4c8b0cc49664abd69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gfxCollider: {fileID: 1221989008}
+  lifeCycle:
+  - {fileID: 11400000, guid: 37359100014491e49b9234ed83f4d915, type: 2}
+  - {fileID: 11400000, guid: 5fefab8a533961846b6a0e930c28c13f, type: 2}
+--- !u!114 &374006312
+MonoBehaviour:
   m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (16)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -3.3365288
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.45999908
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 9.887793
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &530680753
-PrefabInstance:
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 374006304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d30ceb1050394b34dbacf958d687fc03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  minHunger: 0
+  minHealth: 0
+  _health: 0
+  _hunger: 0
+--- !u!114 &374006313
+MonoBehaviour:
   m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (22)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -2.4292784
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -9.587124
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &572731279
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_Name
-      value: SB Carnivore
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 3.1936448
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1.0000002
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 4.5751805
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 374006304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d24590da5532d64aa083115282fffea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  threatList: []
+  foodList: []
+  preyList: []
+  friendList: []
 --- !u!1 &650598662
 GameObject:
   m_ObjectHideFlags: 0
@@ -891,7 +501,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   selectedHUD: {fileID: 6526403442069433511}
---- !u!1001 &806685574
+--- !u!1001 &928894889
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -899,176 +509,71 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 44723060264379778, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_Name
-      value: SB Herbavore (20)
+      value: Herbavore
       objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 2167192061075413249, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -13.523494
+      value: -0.16978264
       objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 2167192061075413249, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0000009536743
+      value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 2167192061075413249, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -17.96167
+      value: 0.16621399
       objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 2167192061075413249, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_LocalRotation.w
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 2167192061075413249, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_LocalRotation.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 2167192061075413249, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_LocalRotation.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 2167192061075413249, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_LocalRotation.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 2167192061075413249, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 2167192061075413249, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+    - target: {fileID: 2167192061075413249, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1423446977351138748, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &848678260
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (12)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -4.5569153
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 5.5336905
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!850595691 &961650873
-LightingSettings:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 6
-  m_GIWorkflowMode: 1
-  m_EnableBakedLightmaps: 1
-  m_EnableRealtimeLightmaps: 0
-  m_RealtimeEnvironmentLighting: 1
-  m_BounceScale: 1
-  m_AlbedoBoost: 1
-  m_IndirectOutputScale: 1
-  m_UsingShadowmask: 1
-  m_BakeBackend: 1
-  m_LightmapMaxSize: 1024
-  m_BakeResolution: 40
-  m_Padding: 2
-  m_LightmapCompression: 3
-  m_AO: 0
-  m_AOMaxDistance: 1
-  m_CompAOExponent: 1
-  m_CompAOExponentDirect: 0
-  m_ExtractAO: 0
-  m_MixedBakeMode: 2
-  m_LightmapsBakeMode: 1
-  m_FilterMode: 1
-  m_LightmapParameters: {fileID: 15204, guid: 0000000000000000f000000000000000, type: 0}
-  m_ExportTrainingData: 0
-  m_TrainingDataDestination: TrainingData
-  m_RealtimeResolution: 2
-  m_ForceWhiteAlbedo: 0
-  m_ForceUpdates: 0
-  m_FinalGather: 0
-  m_FinalGatherRayCount: 256
-  m_FinalGatherFiltering: 1
-  m_PVRCulling: 1
-  m_PVRSampling: 1
-  m_PVRDirectSampleCount: 32
-  m_PVRSampleCount: 512
-  m_PVREnvironmentSampleCount: 256
-  m_PVREnvironmentReferencePointCount: 2048
-  m_LightProbeSampleCountMultiplier: 4
-  m_PVRBounces: 2
-  m_PVRMinBounces: 2
-  m_PVREnvironmentImportanceSampling: 1
-  m_PVRFilteringMode: 1
-  m_PVRDenoiserTypeDirect: 1
-  m_PVRDenoiserTypeIndirect: 1
-  m_PVRDenoiserTypeAO: 1
-  m_PVRFilterTypeDirect: 0
-  m_PVRFilterTypeIndirect: 0
-  m_PVRFilterTypeAO: 0
-  m_PVRFilteringGaussRadiusDirect: 1
-  m_PVRFilteringGaussRadiusIndirect: 5
-  m_PVRFilteringGaussRadiusAO: 2
-  m_PVRFilteringAtrousPositionSigmaDirect: 0.5
-  m_PVRFilteringAtrousPositionSigmaIndirect: 2
-  m_PVRFilteringAtrousPositionSigmaAO: 1
-  m_PVRTiledBaking: 0
-  m_NumRaysToShootPerTexel: -1
-  m_RespectSceneVisibilityWhenBakingGI: 0
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 44723060264379778, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 374006305}
+    - targetCorrespondingSourceObject: {fileID: 44723060264379778, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 374006312}
+    - targetCorrespondingSourceObject: {fileID: 44723060264379778, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 374006308}
+    - targetCorrespondingSourceObject: {fileID: 44723060264379778, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 374006311}
+    - targetCorrespondingSourceObject: {fileID: 44723060264379778, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 374006313}
+  m_SourcePrefab: {fileID: 100100000, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
 --- !u!1 &963194225
 GameObject:
   m_ObjectHideFlags: 0
@@ -1176,519 +681,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scrollSensitivity: 20
   zoomSensitivity: 1
---- !u!1001 &1107447812
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (21)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -7.349413
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.0000019073486
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0.62259865
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &1189162102
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (1)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -11.7502
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.0000019073486
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -5.815733
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &1247954338
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (10)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -8.875816
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 4.783581
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &1286701702
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (19)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -11.417878
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -20.525785
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &1311933463
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_Name
-      value: SB Omnivore
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -2.4072378
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 1.9473648
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: dc2c303a1778dbd4ebb3b9ed26223a5b, type: 3}
---- !u!1001 &1438355809
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (7)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -3.5908933
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 10.347296
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &1463352238
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (15)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -1.6996803
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.9199991
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 1.7222795
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &1484587388
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (11)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 1.1753049
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0.6674671
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &1608414370
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (18)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 3.8479693
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.0000019073486
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -2.6251736
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
+--- !u!136 &1221989008 stripped
+CapsuleCollider:
+  m_CorrespondingSourceObject: {fileID: 8929728953310359236, guid: b33f84b07f9b22d4f839cad378df0c34, type: 3}
+  m_PrefabInstance: {fileID: 928894889}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1646326285
 GameObject:
   m_ObjectHideFlags: 0
@@ -1827,234 +824,6 @@ MonoBehaviour:
   m_MinRegionArea: 2
   m_NavMeshData: {fileID: 23800000, guid: 65839d9ebde37f544801ddc3a1fe6233, type: 2}
   m_BuildHeightMesh: 0
---- !u!1001 &1672088707
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_Name
-      value: SB Carnivore (1)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -8.396254
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.36799812
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 1.6010828
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
---- !u!1001 &1708284565
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (2)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -6.403183
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 4.413986
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &1711086147
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (8)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -4.3039412
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 9.524084
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &1756838705
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_Name
-      value: SB Carnivore (4)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.74775124
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 5.292469
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
 --- !u!1 &1990970802
 GameObject:
   m_ObjectHideFlags: 0
@@ -2103,291 +872,6 @@ MonoBehaviour:
   rowLength: 14
   columnLength: 46
   interval: 2
---- !u!1001 &2025998338
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_Name
-      value: SB Carnivore (3)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -3.331274
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.92
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0.750041
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
---- !u!1001 &2032113273
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (9)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -2.5986304
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 12.400913
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &2070933135
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore (14)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.44586658
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -1.5471802
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
---- !u!1001 &2094909955
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_Name
-      value: SB Carnivore (2)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -2.7818336
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.0000009536743
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 10.532987
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 0ab3097738ed95b49b50dce9f142c91a, type: 3}
---- !u!1001 &2104504267
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 44723060264379778, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_Name
-      value: SB Herbavore
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.64383054
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 2.2821312
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2167192061075413249, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cb0b0d08ac212134bb897240a1f424ff, type: 3}
 --- !u!114 &79801471076084593
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3567,32 +2051,5 @@ SceneRoots:
   - {fileID: 705507995}
   - {fileID: 703394065}
   - {fileID: 3522429080998702070}
-  - {fileID: 2104504267}
-  - {fileID: 572731279}
-  - {fileID: 1311933463}
-  - {fileID: 1189162102}
-  - {fileID: 1708284565}
-  - {fileID: 203356078}
-  - {fileID: 86462194}
-  - {fileID: 134574771}
-  - {fileID: 229413153}
-  - {fileID: 1438355809}
-  - {fileID: 1711086147}
-  - {fileID: 2032113273}
-  - {fileID: 1247954338}
-  - {fileID: 1484587388}
-  - {fileID: 848678260}
-  - {fileID: 1672088707}
-  - {fileID: 2094909955}
-  - {fileID: 2025998338}
-  - {fileID: 1756838705}
-  - {fileID: 274854202}
-  - {fileID: 2070933135}
-  - {fileID: 1463352238}
-  - {fileID: 392035953}
-  - {fileID: 252484909}
-  - {fileID: 1608414370}
-  - {fileID: 1286701702}
-  - {fileID: 806685574}
-  - {fileID: 1107447812}
-  - {fileID: 530680753}
+  - {fileID: 353960804}
+  - {fileID: 928894889}
